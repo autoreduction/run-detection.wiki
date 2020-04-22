@@ -12,3 +12,12 @@ As this is a light weight project, we will keep the git workflow simple.
 * Stick to the PEP8 standards (this will be checked by pylint on the continuous integration builds)
 * Readability is king! Whilst this project does have some efficiency constraints to consider readable, maintainable code is best. Try to consider this when writing long functions or naming variables (this includes code changes in the testing framework!).
 * Document code as you go. Please add / update README files as you make changes. This is a small project so shouldn't be too difficult to keep up to date.
+* When testing please use the following docstring style for each test case:
+```
+def name_of_test(...):
+   """
+   Test: The expected outcome of the test
+   When: The scenario the test is being run in
+   """
+```
+for examples of this look at the [MessageBrokerCleint Tests](https://github.com/ISISSoftwareServices/ISISFilePolling/blob/master/src/tests/test_message_broker.py)
