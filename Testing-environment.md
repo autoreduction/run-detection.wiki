@@ -1,0 +1,2 @@
+#### Test SAN Share
+In order to mock the interactions with the ISIS Data Cache, a similar SAN Share environment has been set up. This is accessible behind the VPN at `\\ISIS.cclrc.ac.uk\Shares\ISISDataCacheTest`. As this is a test environment, please do not assume that state will be preserved for any length of time. It may also be a good idea to contact other project members before use to ensure that there isn't any overlap when testing. 
